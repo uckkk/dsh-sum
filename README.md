@@ -5,3 +5,9 @@
 ```bash
 dsh plugin add github:uckkk/dsh-sum
 ```
+
+## 安装
+
+```bash
+dsh plugin add github:uckkk/dsh-sum
+```
